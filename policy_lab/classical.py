@@ -36,12 +36,16 @@ def validate_scenario(scenario: Scenario) -> Scenario:
         raise ScenarioValidationError("id must be a nonempty string.")
 
     attributes = scenario["attributes"]
+
     if not isinstance(attributes, list):
         raise ScenarioValidationError("attributes must be a list.")
+
     if not 1 <= len(attributes) <= 4:
-        raise ScenarioValidationError("attributes must contain one to four names.")
-    if len(set(attributes)) != len(attributes):
-        raise ScenarioValidationError("attributes must be unique.")
+        raise ScenarioValidationError(
+            "attributes must contain one to four names."
+        )
+
+    # Validate attribute types and format before checking uniqueness.
     for attribute in attributes:
         if (
             not isinstance(attribute, str)
@@ -55,6 +59,10 @@ def validate_scenario(scenario: Scenario) -> Scenario:
             )
 
     declared = set(attributes)
+
+    if len(declared) != len(attributes):
+        raise ScenarioValidationError("attributes must be unique.")
+
     _validate_rule("allow_any", scenario["allow_any"], declared)
     _validate_rule("forbid_any", scenario["forbid_any"], declared)
     return scenario

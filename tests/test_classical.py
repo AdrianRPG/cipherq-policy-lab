@@ -90,6 +90,13 @@ class ClassicalEvaluatorTests(unittest.TestCase):
         bad_scenarios = [
             {},
             {
+                "schema_version": "1.0",
+                "id": "nested_attribute",
+                "attributes": ["A", ["B"]],
+                "allow_any": [["A"]],
+                "forbid_any": [["A"]],
+            },
+            {
                 "schema_version": "2.0",
                 "id": "bad",
                 "attributes": ["C"],
