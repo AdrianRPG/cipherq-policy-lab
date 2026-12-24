@@ -13,7 +13,9 @@ Built for the Qollab × IonQ Global Quantum Hackathon 2026.
 
 The classical evaluator and quantum rule compiler are connected through a Python entry point, one-job execution adapter and candidate reporting. Original and corrected policies have run end to end on Qollab's built-in and IonQ Aria 1 simulators. See `docs/INTEGRATION.md` for backend-specific evidence and remaining checks.
 
-The integrated project is publicly available on Qollab: [Run CipherQ Policy Lab](https://qollab.xyz/u/bmino/cipherq-policy-lab-2). Final hackathon submission is pending.
+The integrated project is publicly available on Qollab and was submitted under the Student Track at the Florida International University (FIU) node of the 2026 Qollab × IonQ Global Quantum Hackathon, as part of the Quantum Unlocked theme.
+
+**[Launch CipherQ Policy Lab on Qollab ↗](https://qollab.xyz/u/bmino/cipherq-policy-lab-2)**
 
 ## Project experience
 

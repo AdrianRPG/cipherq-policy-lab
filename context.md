@@ -1,12 +1,30 @@
-# Policy Lab — Project Context
+# CipherQ Policy Lab — Project Context & Planning
 
-## Status
+> **Documentation Status:** Historical planning record
 
-Policy Lab is a new project by team CipherQ for the Qollab × IonQ Global Quantum Hackathon.
+## Project Status
 
-The team has created and cloned its GitHub repository and established collaborator access. Application implementation and Qollab compatibility have not yet been verified.
+CipherQ Policy Lab was developed by Team CipherQ for the 2026 Qollab × IonQ Global Quantum Hackathon and submitted under the Student Track at Florida International University (FIU).
 
-Plans in this document are not claims of completed functionality.
+The integrated application was published on Qollab following local implementation, compatibility testing, and experimental validation within the documented scope.
+
+**[Launch CipherQ Policy Lab on Qollab ↗](https://qollab.xyz/u/bmino/cipherq-policy-lab-2)**
+
+## Document Purpose
+
+This document preserves the project's original planning process, including technical objectives, architectural decisions, team responsibilities, platform constraints, and initial development requirements.
+
+The planning sections below reflect the assumptions and proposed functionality established during the early stages of development. Individual requirements and proposed features may differ from the final implementation.
+
+For current implementation details and documented experimental results, refer to:
+
+- [Project Overview](README.md)
+- [Integration and Validation](docs/INTEGRATION.md)
+- [Technical Interface Specification](docs/INTERFACE.md)
+- [Qollab Compatibility](docs/QOLLAB_COMPATIBILITY.md)
+- [Qollab Project Guide](docs/QOLLAB_PROJECT.md)
+
+---
 
 ## Purpose
 
