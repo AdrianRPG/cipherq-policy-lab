@@ -40,6 +40,22 @@ The original circuit was transpiled to 537 operations, depth 403; the corrected 
 
 Qollab runtime: Python 3.14.2, Qiskit 2.5.2, NumPy 2.4.6. IonQ application runs reported Qiskit-IonQ 1.0.2. Earlier two-qubit compatibility checks are historical probe evidence in `QOLLAB_COMPATIBILITY.md`.
 
-The draft Project Card now contains the guide preserved in `docs/QOLLAB_PROJECT.md`, including scenario selection, bit ordering and scientific limitations. The private draft remains unpublished. The multiple-solution and overlapping-OR application paths passed locally; they have not yet been run on Qollab.
+## Publication and Submission Status
 
-Still pending: independent teammate review, public publication, final educational presentation, required video and submission. A separate device/account reproduction has not been tested. Integration work lives on `feat/qollab-integration`; teammates must fetch that branch to review it. Other teammates' checkouts do not update automatically.
+The integrated CipherQ Policy Lab application was published on Qollab and submitted under the Student Track at the Florida International University (FIU) node of the 2026 Qollab × IonQ Global Quantum Hackathon, as part of the Quantum Unlocked theme.
+
+- **Project status:** Published and submitted
+- **Team:** CipherQ
+- **Track:** Student Track
+- **Theme:** Quantum Unlocked
+- **Platform:** [Qollab](https://qollab.xyz/u/bmino/cipherq-policy-lab-2)
+
+The project guide is preserved in [QOLLAB_PROJECT.md](QOLLAB_PROJECT.md), covering scenario selection, bit ordering, execution guidance, and scientific limitations.
+
+## Validation Scope and Limitations
+
+The multiple-solution and overlapping-OR scenarios passed local validation during integration. At the time of the documented integration tests, these scenarios had not been executed on Qollab.
+
+Independent reproduction using a separate device or account was not included in the documented validation process.
+
+The experimental results reported in this document reflect the recorded integration runs and their associated execution environments. Additional validation would be required to establish reproducibility across independent environments and hardware configurations.

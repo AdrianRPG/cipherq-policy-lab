@@ -1,6 +1,14 @@
 # Qollab compatibility — Boris
 
-Status: asymmetric probe verified on both the built-in simulator and IonQ Aria 1 simulator in the private [Qollab draft](https://qollab.xyz/u/bmino/cipherq-policy-lab-2). The later full application checks are recorded in [INTEGRATION.md](INTEGRATION.md). This page retains historical probe evidence.
+> **Documentation Status:** Historical compatibility testing and preliminary validation.
+
+The asymmetric compatibility probe was successfully verified on both the Qollab built-in simulator and the IonQ Aria 1 simulator during the initial development phase.
+
+This document preserves the experimental evidence collected before full application integration.
+
+The completed CipherQ Policy Lab application is publicly available on [Qollab](https://qollab.xyz/u/bmino/cipherq-policy-lab-2).
+
+For subsequent integration tests, experimental results, and validation limitations, refer to [Integration and Validation](INTEGRATION.md).
 
 Local checks completed: both Python files parse successfully; decoder checks passed for asymmetric and multiple outcomes and rejected malformed keys, negative counts, noninteger counts and Boolean counts. Local Python is 3.10.11 with no Qiskit installed, so no local circuit execution was performed. These checks do not establish Qollab compatibility.
 
@@ -57,6 +65,25 @@ Before the built-in superposition run, the project page was reloaded. The saved 
 | Selected IonQ simulator/model and returned counts | Passed: Aria 1, 128/128 canonical `10` |
 | Page-reload reproduction | Passed on built-in; separate device/account still unverified |
 
-At the probe checkpoint, the private draft contained the probe as `main.py`, `probe_helper.py`, the unchanged starter requirements, and the existing Project Card. The application integration subsequently replaced the draft entry point; the original probe remains in `qollab_probe/`. It has not been published. To repeat, open Code → Run Project → Run, set Shots to 128, choose Superposition, then select either tested simulator. The later integration uses `docs/INTERFACE.md`; see `INTEGRATION.md` for its separate verification evidence.
+## Historical Probe and Reproducibility
+
+During preliminary compatibility testing, the private Qollab draft contained the original `main.py`, `probe_helper.py`, the unchanged starter requirements, and the existing Project Card.
+
+The subsequent application integration replaced the preliminary entry point with the complete CipherQ Policy Lab implementation. The original compatibility probe is preserved in the [qollab_probe directory](../qollab_probe/) for reference and reproducibility.
+
+The standalone probe was used exclusively for preliminary compatibility testing. The published Qollab project contains the integrated application.
+
+To reproduce the original superposition test using the preserved probe files:
+
+1. Create a separate Qollab draft following the probe procedure documented above.
+2. Open **Code → Run Project → Run**.
+3. Set the shot count to `128`.
+4. Select the **Superposition** option.
+5. Select either of the two previously tested simulators.
+
+For the shared technical interface and subsequent application validation, refer to:
+
+- [Technical Interface Specification](INTERFACE.md)
+- [Integration and Validation](INTEGRATION.md)
 
 This probe establishes integration wiring only. It does not validate the policy compiler, oracle phase, auxiliary cleanup or the complete application. The shared component contract remains in `docs/INTERFACE.md`.
